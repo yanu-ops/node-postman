@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>User Management</h1>
+
+  <div class="add-form">
+    <input type="text" id="name" placeholder="Name" />
+    <input type="email" id="email" placeholder="Email" />
+    <button id="addBtn">Add User</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>ID</th><th>Name</th><th>Email</th><th>Action</th></tr>
+    </thead>
+    <tbody id="userTable"></tbody>
+  </table>
+
+  <script src="app.js"></script>
+</body>
+</html>
